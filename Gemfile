@@ -13,6 +13,7 @@ group :development, :test do
   gem "concurrent-ruby", "1.3.4"
   gem "factory_bot_rails"
   gem "jquery-rails"
+  gem "json", "2.21.2"
   gem "matrix"
   gem "pry-rails"
   gem "puma"
