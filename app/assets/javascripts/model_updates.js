@@ -12,3 +12,5 @@
 document.addEventListener("turbolinks:load", function() {
   ModelUpdates.update()
 })
+
+// Keep this client entry point in the JavaScript asset lane.
