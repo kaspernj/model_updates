@@ -13,4 +13,4 @@ document.addEventListener("turbolinks:load", function() {
   ModelUpdates.update()
 })
 
-// Keep this client entry point in the JavaScript asset lane.
+// Path-filter probe: this client entry point belongs to the JavaScript lane.
