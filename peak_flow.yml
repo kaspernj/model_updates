@@ -1,14 +1,11 @@
-environment:
-  REDIS_URL: redis://redis:6379/0
 rvm: true
-services:
-  redis:
-    image: redis:5.0.7
-    expose:
-      - 6379
 builds:
   ruby:
     name: Ruby and integration tests
+    databases:
+      cache:
+        engine: redis
+        version: 7
     paths:
       - "**"
       - "!app/assets/config/**"
