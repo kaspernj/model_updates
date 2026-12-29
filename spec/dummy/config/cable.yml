@@ -3,6 +3,9 @@ development:
 
 test:
   adapter: redis
+<% if ENV.key?("DB_CACHE_DATABASE_PREFIX") %>
+  channel_prefix: <%= ENV.fetch("DB_CACHE_DATABASE_PREFIX") %>dummy_test
+<% end %>
 
 production:
   adapter: redis
